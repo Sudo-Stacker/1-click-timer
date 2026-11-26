@@ -1,0 +1,1076 @@
+._page_4445g_1 {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 24px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    color: var(--ink);
+}
+
+._header_4445g_11 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+._title_4445g_17 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+._close_4445g_23 {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: var(--ink);
+    transition: color 160ms ease;
+}
+
+._close_4445g_23:hover {
+    color: var(--accent);
+}
+
+._close_4445g_23 svg {
+    inline-size: 18px;
+    block-size: 18px;
+}
+
+._panel_4445g_42 {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+._panelTitle_4445g_52 {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+}
+
+._field_4445g_61 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+._fieldRow_4445g_67 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+._fieldLabel_4445g_73 {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 72px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* The glyph in a field label (Sound, Ring for), sized like the buttons'. */
+._fieldLabel_4445g_73 svg {
+    flex: none;
+    inline-size: var(--size-settings-icon);
+    block-size: var(--size-settings-icon);
+}
+
+._value_4445g_89 {
+    margin-left: auto;
+    color: var(--ink-soft);
+    font-variant-numeric: tabular-nums;
+}
+
+._slider_4445g_95 {
+    width: 100%;
+    accent-color: var(--accent);
+}
+
+._select_4445g_100 {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--panel-border);
+    background: var(--surface);
+    color: var(--ink);
+}
+
+._swatches_4445g_108 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+._swatch_4445g_108 {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--panel-border);
+    background: var(--swatch, transparent);
+}
+
+._swatch_4445g_108[data-selected='true'] {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+._button_4445g_127 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--panel-border);
+    color: var(--ink);
+    font-weight: 600;
+    transition:
+        color 160ms ease,
+        border-color 160ms ease;
+}
+
+/* The glyph keeps its weight whatever the label length. */
+._button_4445g_127 svg {
+    flex: none;
+    inline-size: var(--size-settings-icon);
+    block-size: var(--size-settings-icon);
+}
+
+._button_4445g_127:hover:not(:disabled) {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+._button_4445g_127:disabled {
+    opacity: var(--disabled-opacity);
+    cursor: default;
+}
+
+/* The icon-only Preview button (a play glyph): square, and the meaning lives in
+   `aria-label` for assistive tech and `title` for the tooltip. */
+._iconButton_4445g_161 {
+    display: grid;
+    place-items: center;
+    inline-size: 34px;
+    block-size: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--panel-border);
+    color: var(--ink);
+    transition:
+        color 160ms ease,
+        border-color 160ms ease;
+}
+
+._iconButton_4445g_161 svg {
+    inline-size: var(--size-settings-icon);
+    block-size: var(--size-settings-icon);
+}
+
+._iconButton_4445g_161:hover:not(:disabled) {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+._iconButton_4445g_161:disabled {
+    opacity: var(--disabled-opacity);
+    cursor: default;
+}
+
+._hint_4445g_189 {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 12px;
+}
+
+._footer_4445g_195 {
+    /* Four actions, so a two-column grid: one row cannot hold them all inside
+       the page's width, and a wrapped flex row would break the alignment. */
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ._close_4445g_23,
+    ._button_4445g_127,
+    ._iconButton_4445g_161 {
+        transition: none;
+    }
+}
+/*
+ * The stage: the face plus the readout control that overlays the disc at its
+ * centre. `container-type: size` lets the control size itself from the face's
+ * rendered side (`cqmin`) — the square viewBox is letterboxed, so the rendered
+ * face is the smaller of the element's two sides.
+ */
+._stage_llujd_7 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    container-type: size;
+}
+
+/* The face fills the space it is given; the aspect ratio keeps the dial square. */
+
+._face_llujd_16 {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    /*
+     * Only the disc — minus the readout disc at its centre — starts a timer, so
+     * the crosshair is reserved for it and the rest of the face keeps the
+     * pointer's default arrow. `data-pickable` comes from the same check that
+     * decides hover and click (see `durationAt` in `TimerFace.tsx`), so the
+     * cursor cannot disagree with what a click actually does.
+     */
+    cursor: default;
+}
+
+._face_llujd_16[data-pickable='true'] {
+    cursor: crosshair;
+}
+
+._face_llujd_16:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 12px;
+}
+
+._disc_llujd_41 {
+    /* No rim: the inner shadow below sets the disc's edge. */
+    fill: var(--face);
+}
+
+/*
+ * Source for the disc's inner shadow. The filter replaces this paint with the
+ * shadow, so only the circle's alpha is ever seen — but it has to be opaque for
+ * the filter to have something to work with.
+ */
+._discInnerShadow_llujd_51 {
+    fill: var(--surface);
+}
+
+/* ---- dial chrome (static) ---- */
+
+._tickMinor_llujd_57 {
+    stroke: var(--dial-mark);
+    stroke-width: var(--stroke-tick-minor);
+    stroke-linecap: round;
+}
+
+._tickMajor_llujd_63 {
+    stroke: var(--dial-mark);
+    stroke-width: var(--stroke-tick-major);
+    stroke-linecap: round;
+}
+
+._numeral_llujd_69 {
+    fill: var(--dial-mark);
+    font-family: var(--font-ui);
+    font-size: var(--size-numeral);
+    font-weight: var(--weight-numeral);
+    /* Tighten the pair of digits in "10", "15", ... into one mark. */
+    font-kerning: normal;
+    letter-spacing: var(--tracking-numeral);
+    font-variant-numeric: tabular-nums;
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
+/*
+ * Every numeral is a one-click shortcut to its own duration. `bounding-box`
+ * makes the whole numeral a solid hit target, so the gap between the digits of
+ * "15" does not fall through to the face; the pointer cursor advertises it. The
+ * preview numeral is not part of the ring, so it is left alone.
+ */
+._numeralRing_llujd_88 text {
+    pointer-events: bounding-box;
+    cursor: pointer;
+    transition: fill 120ms ease;
+}
+
+/*
+ * Hovering a numeral previews it, so it wears the preview colour — the same
+ * signal the preview arc, its numeral and its ticks use, since all four read
+ * `--preview` — and reads as the one-click shortcut it is. `--preview` is the
+ * chosen Remaining colour, or the theme's red under Gradient, so the preview
+ * never follows the live sector colour.
+ */
+._numeralRing_llujd_88 text:hover {
+    fill: var(--preview);
+}
+
+/*
+ * While a duration is previewed the whole ring fades out, so the preview numeral
+ * is the only number on the face (AGENTS.md "Preview numeral"). It is faded, not
+ * unmounted: the numeral under the pointer has to keep its hit target, or the
+ * preview would flicker and the click that starts the timer would miss it.
+ * `data-previewing` is set by the face only when an arc is actually drawn, so
+ * hovering the 0 numeral leaves the ring alone.
+ */
+._numeralRing_llujd_88 {
+    transition: opacity 120ms ease;
+}
+
+._face_llujd_16[data-previewing='true'] ._numeralRing_llujd_88 {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ._numeralRing_llujd_88,
+    ._numeralRing_llujd_88 text {
+        transition: none;
+    }
+}
+
+/* ---- remaining time ---- */
+
+/*
+ * Faintly translucent, so the disc's edge shadow reads through it. The ticks
+ * are painted over it (see `TimerFace`), so the fill never dims their ink.
+ */
+._sector_llujd_134 {
+    fill: var(--remaining);
+    fill-opacity: var(--remaining-alpha);
+}
+
+/* A paused timer keeps its shape but recedes. */
+._sector_llujd_134[data-active='false'] {
+    opacity: var(--paused-opacity);
+}
+
+/* ---- conic remaining sector ---- */
+
+/*
+ * The Conic appearance: the same annular wedge, painted with a fixed sweep instead
+ * of one flat colour. `fill` cannot take a CSS gradient, so it is a gradient layer
+ * inside a `foreignObject` (`RemainingTime`) drawn in the sector's place in the
+ * paint order, so the ticks still cover it. Its shape is the flat sector's own
+ * path, applied as an SVG `clipPath` on the `foreignObject`, so a real geometric
+ * clip anti-aliases its edges — a gradient mask would leave the wedge's radial
+ * edges hard and stair-stepped.
+ */
+._conicClip_llujd_155 {
+    pointer-events: none;
+}
+
+._conicSector_llujd_159 {
+    pointer-events: none;
+    opacity: var(--remaining-alpha);
+    background: var(--sector-fill);
+}
+
+/* A paused timer keeps its shape and takes the same grey, receding like the flat sector. */
+._conicSector_llujd_159[data-active='false'] {
+    opacity: var(--paused-opacity);
+}
+
+/* ---- preview arc ---- */
+
+/*
+ * Wears `--preview` with the preview numeral and the ticks it covers, so the
+ * three read as one mark. Deliberately NOT the sector's `--remaining`: the
+ * preview shows the colour a timer will run in, so it stays in colour even while
+ * the sector is grey for a pause.
+ */
+._previewArc_llujd_178 {
+    fill: none;
+    stroke: var(--preview);
+    stroke-width: var(--stroke-tick-major);
+    stroke-opacity: var(--remaining-alpha);
+}
+
+/*
+ * The preview numeral wears the same colour as the arc and the ticks it belongs
+ * to — `--preview`. Solid rather than the sector's `--remaining-alpha`: that
+ * alpha is for a translucent overlay on the dial, and this numeral sits on the
+ * plain face.
+ *
+ * `pointer-events: none` matters: it is drawn exactly over the faded ring
+ * numeral, and the ring numeral must stay the hit target so hovering does not
+ * flicker and clicking still starts the timer.
+ */
+._previewNumeral_llujd_195 {
+    fill: var(--preview);
+    pointer-events: none;
+}
+
+/*
+ * A preview tick keeps the ticks' geometry and takes the preview colour, like the
+ * arc and the preview numeral it belongs to.
+ */
+._tickPreview_llujd_204 {
+    stroke: var(--preview);
+}
+
+/* ---- centre readout ---- */
+
+._readoutDisc_llujd_210 {
+    fill: var(--readout-surface);
+}
+
+/* Size is set inline from `dial.ts`, derived from the disc radius. */
+._readout_llujd_210 {
+    fill: var(--readout);
+    font-family: var(--font-numeric);
+    font-weight: var(--weight-readout);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: var(--tracking-readout);
+    text-anchor: middle;
+    dominant-baseline: central;
+    transition: opacity 120ms ease;
+}
+
+/*
+ * The readout control: restart, while the timer is paused or ringing, revealed on
+ * the readout disc. It is an HTML `<button>` overlaid on the face rather than an
+ * SVG element, so it keeps native semantics and stays outside the face's
+ * `role="slider"` (see `ReadoutControl`). Its click surface is the whole disc,
+ * so its size is the disc's diameter: the ratio comes from `dial.ts` and the
+ * face's rendered side is `cqmin` (see `.stage`).
+ */
+._readoutControl_llujd_234 {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    inline-size: calc(100cqmin * var(--readout-disc-ratio));
+    block-size: calc(100cqmin * var(--readout-disc-ratio));
+    padding: 0;
+    border-radius: 50%;
+    color: var(--remaining);
+    opacity: 0;
+    transition: opacity 120ms ease;
+    touch-action: manipulation;
+}
+
+._readoutControl_llujd_234 svg {
+    inline-size: var(--size-readout-control-icon);
+    block-size: var(--size-readout-control-icon);
+}
+
+._readoutControl_llujd_234:hover,
+._readoutControl_llujd_234:focus-visible {
+    opacity: 1;
+}
+
+/* Nothing to hover with: keep the control visible wherever it exists. */
+@media (hover: none) {
+    ._readoutControl_llujd_234 {
+        opacity: 1;
+    }
+}
+
+/*
+ * The readout steps aside while the control is showing, so the button reads as
+ * replacing the number rather than sitting on top of it.
+ */
+._stage_llujd_7:has(._readoutControl_llujd_234:hover) ._readout_llujd_210,
+._stage_llujd_7:has(._readoutControl_llujd_234:focus-visible) ._readout_llujd_210 {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ._readoutControl_llujd_234,
+    ._readout_llujd_210 {
+        transition: none;
+    }
+}
+
+/* ---- branding ---- */
+
+/*
+ * The creator mark: the wordmark, filled in the dial's ink so it recolours with
+ * the numerals and ticks (see `CreatorMark`). `pointer-events: none` keeps the
+ * mark from becoming a hit target on the disc underneath it.
+ */
+._creatorMark_llujd_290 {
+    fill: var(--dial-mark);
+    pointer-events: none;
+    transition: opacity 120ms ease;
+}
+
+/*
+ * The mark is the maker's, not the timer's, so it steps aside while the timer
+ * runs: on a projector the remaining sector is what the room is watching, and
+ * branding beside a countdown is noise (AGENTS.md "Creator mark"). Faded rather
+ * than unmounted, so it neither pops in nor pops out when a timer starts or
+ * stops; `data-running` is set by the face from the timer status, the same way
+ * `data-previewing` drives the numeral ring.
+ */
+._face_llujd_16[data-running='true'] ._creatorMark_llujd_290 {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ._creatorMark_llujd_290 {
+        transition: none;
+    }
+}
+
+._caption_llujd_314 {
+    /* Same ink as the numerals (`.numeral` above), so recolouring the face
+       recolours the caption with it. */
+    fill: var(--dial-mark);
+    font-family: var(--font-ui);
+    font-size: var(--size-caption);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+/*
+ * The controls live on the four corners of the dial's square, not in a row of
+ * their own. The square is the letterboxed face (a square viewBox with the
+ * default `xMidYMid meet`), so its edges sit half the letterbox margin in from
+ * the slot's edges: `cqw`/`cqh` are the slot (the size container is `.faceSlot`
+ * in `TimerApp.module.css`) and `cqmin` is the square's side.
+ */
+._corners_rejwp_8 {
+    position: absolute;
+    top: calc(50cqh - 50cqmin);
+    left: calc(50cqw - 50cqmin);
+    width: 100cqmin;
+    height: 100cqmin;
+    /* The overlay spans the whole face, so it takes the pointer only on its
+       buttons; everything else stays with the dial underneath. */
+    pointer-events: none;
+    transition: opacity 160ms ease;
+}
+
+/*
+ * While the dial is being previewed the corner controls fade out with the
+ * numeral ring, so the face shows nothing but the choice being made (AGENTS.md
+ * "Set a custom timer"). `data-pickable` is the signal the face already sets to
+ * change its cursor and to fade these controls (the ring itself fades off
+ * `data-previewing`), so keying off it here keeps the two from drifting apart.
+ * The pointer can only reach a control after it has left the disc — and the
+ * numeral ring beyond it — which is exactly when `data-pickable` goes false, so
+ * the controls always fade back before a click can land. A control that holds
+ * keyboard focus stays put, so the group is never hidden out from under the
+ * keyboard.
+ */
+*:has([data-pickable='true']) + ._corners_rejwp_8:not(:has(:focus-visible)) {
+    opacity: 0;
+}
+
+/*
+ * The corner controls are soft plastic: a flat disc of the surface colour with
+ * no shading of its own, lifted off the face by the light *around* it — a bright
+ * cast off the top-left, a soft shade off the bottom-right (`--control-soft-shadow`,
+ * see `tokens.css`) — and given an edge by a hairline rim in a single colour all
+ * the way round. The glyph stays black by default and red on hover, so the dial
+ * keeps the loudest ink.
+ */
+._button_rejwp_44 {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--size-corner-control);
+    height: var(--size-corner-control);
+    /* The percentage glyph below resolves against the content box, so the UA's
+       default button padding has to go for it to be a fraction of the control. */
+    padding: 0;
+    border-radius: 50%;
+    border: var(--control-border) solid var(--control-rim);
+    background: var(--surface);
+    box-shadow: var(--control-soft-shadow);
+    color: var(--control-ink);
+    pointer-events: auto;
+    transition: color 160ms ease;
+}
+
+/*
+ * Pressed, two casts turn inwards and swap corners, so the disc sinks into the
+ * face — but the outer light that lifts it stays, so it reads as pressed rather
+ * than flattened. Not transitioned: a press wants to answer at once.
+ */
+._button_rejwp_44:active:not(:disabled) {
+    box-shadow: var(--control-soft-shadow-pressed);
+}
+
+/* The glyph is a fraction of the control, so it scales with the dial with it. */
+._button_rejwp_44 svg {
+    inline-size: var(--size-corner-icon);
+    block-size: var(--size-corner-icon);
+}
+
+._button_rejwp_44:hover:not(:disabled),
+._button_rejwp_44:focus-visible,
+._button_rejwp_44[aria-pressed='true'] {
+    color: var(--accent);
+}
+
+._button_rejwp_44:disabled {
+    opacity: var(--disabled-opacity);
+    cursor: default;
+}
+
+/* One corner each, set in from the square's edge by `--corner-inset`. */
+._button_rejwp_44[data-corner='top-left'] {
+    top: var(--corner-inset);
+    left: var(--corner-inset);
+}
+
+._button_rejwp_44[data-corner='top-right'] {
+    top: var(--corner-inset);
+    right: var(--corner-inset);
+}
+
+._button_rejwp_44[data-corner='bottom-left'] {
+    bottom: var(--corner-inset);
+    left: var(--corner-inset);
+}
+
+._button_rejwp_44[data-corner='bottom-right'] {
+    bottom: var(--corner-inset);
+    right: var(--corner-inset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ._corners_rejwp_8,
+    ._button_rejwp_44 {
+        transition: none;
+    }
+}
+._app_13in0_1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-row);
+    width: 100%;
+    height: 100%;
+    padding: var(--pad);
+    overflow: hidden;
+    background: var(--surface);
+    color: var(--ink);
+    transition: background-color 240ms ease;
+}
+
+._app_13in0_1[data-surface='fullscreen'] {
+    --pad: 12px;
+    --gap-row: 10px;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+._app_13in0_1[data-surface='fullscreen'] ._faceSlot_13in0_22 {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+}
+
+._elapsedPanel_13in0_28 {
+    display: flex;
+    flex: 0 0 clamp(112px, 13vw, 168px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 100%;
+    border-left: 1px solid var(--panel-border);
+    padding-left: 12px;
+    text-align: center;
+}
+
+._elapsedLabel_13in0_41 {
+    color: var(--ink-soft);
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+._elapsedValue_13in0_47 {
+    color: var(--ink);
+    font-size: clamp(18px, 2vw, 28px);
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+._elapsedReset_13in0_55 {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    place-items: center;
+    border: 1px solid var(--panel-border);
+    border-radius: 50%;
+    color: var(--ink-soft);
+    transition:
+        color 140ms ease,
+        background-color 140ms ease;
+}
+
+._elapsedReset_13in0_55:hover {
+    background: var(--readout-surface);
+    color: var(--accent);
+}
+
+._elapsedPill_13in0_74 {
+    position: absolute;
+    z-index: 1;
+    top: 72%;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: clamp(110px, 34cqmin, 130px);
+    height: 24px;
+    max-width: calc(100% - 24px);
+    padding: 0 8px;
+    transform: translate(-50%, -50%);
+    border-radius: 6px;
+    background: var(--ink);
+    color: var(--surface);
+    font-size: 7px;
+    line-height: 1;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+._elapsedPillLabel_13in0_97,
+._elapsedPillValue_13in0_98 {
+    flex: 0 0 auto;
+}
+
+._elapsedPillLabel_13in0_97 {
+    color: var(--surface);
+    opacity: 0.78;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+._elapsedPillValue_13in0_98 {
+    color: var(--surface);
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 900;
+}
+
+._elapsedPillReset_13in0_116 {
+    display: grid;
+    flex: 0 0 15px;
+    width: 15px;
+    height: 15px;
+    padding: 0;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 35%);
+    border-radius: 50%;
+    color: var(--surface);
+    pointer-events: auto;
+    transition:
+        color 140ms ease,
+        background-color 140ms ease;
+}
+
+._elapsedPillReset_13in0_116:hover {
+    background: var(--accent);
+    color: var(--surface);
+}
+
+/*
+ * The SVG is given the whole slot and fits its own viewBox inside it, so the
+ * dial is always as large as the space allows. The slot also holds the corner
+ * controls, which is why it is a size container: they place themselves on the
+ * corners of the dial's square (see `TransportControls.module.css`).
+ */
+._faceSlot_13in0_22 {
+    position: relative;
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    container-type: size;
+}
+
+._face_13in0_22 {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ._app_13in0_1 {
+        transition: none;
+    }
+}
+/**
+ * Page-level setup shared by both surfaces (popup and fullscreen tab).
+ *
+ * `[data-surface]` is set on `<html>` by each HTML entry and decides how much
+ * room the app gets: a fixed popup panel, or the whole tab.
+ */
+
+/**
+ * Design tokens.
+ *
+ * Every colour and size the UI uses resolves through a custom property.
+ * Components never name a colour directly. The light palette is the `:root`
+ * default; `[data-theme='dark']` overrides it (AGENTS.md "Settings" — Appearance).
+ * The remaining-colour setting writes over these custom properties at runtime
+ * (`useRemainingColor`), so `design/palette.ts` and the theme here are the only
+ * sources of colour.
+ */
+
+:root {
+    color-scheme: light;
+
+    /* ---- typography ---- */
+    --font-ui: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-numeric: var(--font-ui);
+
+    /* ---- shape ---- */
+    /* The corner controls scale with the dial rather than sitting at a fixed
+       size: `cqmin` is the dial square's side (the `.faceSlot` size container),
+       so these values are only meaningful inside it. 34px on the 352px popup
+       face, and proportionally larger on a big fullscreen dial. */
+    --size-corner-control: 9.66cqmin;
+    /* The glyph, as a fraction of the control — the same shape as
+       `--size-readout-control-icon`. 18px on the 34px control. */
+    --size-corner-icon: 53%;
+    /* How far a corner control is set in from the corner of the dial's square. */
+    --corner-inset: 1.14cqmin;
+    /*
+     * The corner controls read as soft plastic: each is a flat disc of the
+     * surface colour, and it is the light *around* it that gives it its shape —
+     * a bright cast off the top-left, a soft shade off the bottom-right — so it
+     * pops off the face with no frame and a flat face of its own. Every colour
+     * is translucent, so the recipe reads on whatever colour the theme (or the
+     * Face slot) gives the surface.
+     */
+    --control-sheen: rgb(255 255 255 / 90%);
+    --control-cast: rgb(15 23 42 / 22%);
+    --control-press-shade: rgb(15 23 42 / 26%);
+    /* The light around the disc — a bright cast off the top-left, a shade off the
+       bottom-right — is what lifts it off the face, and it stays put in both
+       states, so a pressed control still reads as a piece on the face. */
+    --control-light-cast: -0.8cqmin -0.9cqmin 2cqmin var(--control-sheen);
+    --control-shade-cast: 0.9cqmin 1.1cqmin 2.4cqmin var(--control-cast);
+    --control-soft-shadow: var(--control-light-cast), var(--control-shade-cast);
+    /* Pressed, two casts are added *inside* and swap corners — a shade from the
+       top-left, a catch-light from the bottom-right — so the disc reads as pushed
+       into the face while the outer light that lifts it stays. */
+    --control-soft-shadow-pressed:
+        var(--control-light-cast), var(--control-shade-cast),
+        inset 0.65cqmin 0.65cqmin 1.5cqmin var(--control-press-shade),
+        inset -0.5cqmin -0.5cqmin 1cqmin var(--control-sheen);
+    /*
+     * The control's rim: the surface colour, all the way round, so no line ever
+     * shows at rest and the disc's shape comes from the light around it. The rim
+     * only reads while pressed, where the press-in shadow draws inside the
+     * padding box and leaves this surface-coloured ring showing as a lit edge
+     * around the recess. `--control-border` is `cqmin`, like every size that
+     * scales with the dial (~1.5px on the popup face, larger fullscreen).
+     */
+    --control-border: 0.42cqmin;
+    --control-rim: var(--surface);
+    --gap-row: 10px;
+    --pad: 14px;
+    /* The glyph inside a settings-screen button. A plain size, not `cqmin`: the
+       settings screen is an ordinary page, not a dial container. */
+    --size-settings-icon: 16px;
+    /* Ticks are short hairlines; the strokes shrink with their length so they
+       don't read as dots. */
+    --stroke-tick-minor: 0.35;
+    --stroke-tick-major: 0.8;
+    /* Slight transparency lets the ticks show through the remaining sector. */
+    --remaining-alpha: 0.9;
+    /* A disabled control and a paused sector recede rather than changing ink. */
+    --disabled-opacity: 0.3;
+    --paused-opacity: 0.45;
+
+    /* ---- dial typography (px here means SVG user units) ---- */
+    --size-numeral: 8px;
+    --weight-numeral: 700;
+    --tracking-numeral: -0.03em;
+    /* Was 4.4px in a 106-unit-tall viewBox; the viewBox is now taller, so this
+       is a shade over four times smaller on screen than it used to be. */
+    --size-caption: 1.4px;
+    /* Readout sizes are not tokens: they are derived from the readout disc
+       radius in `lib/dial.ts`, so the text always fits its circle. */
+    --weight-readout: 700;
+    --tracking-readout: 0;
+    /* The readout control's icon, as a fraction of the readout disc, so the
+       glyph scales with the disc instead of being a fixed size. */
+    --size-readout-control-icon: 56%;
+
+    /* ---- palette ---- */
+    /* A milky off-white, like sun-bleached white plastic, rather than pure
+       white: it leaves the corner controls room to catch a lighter light along
+       one rim and fall into shade along the other (`--control-soft-shadow`),
+       which is what gives them their soft, raised look. */
+    --surface: #e2dccf;
+    /* The face is the page background; only the disc is drawn. */
+    --face: transparent;
+
+    --ink: #14181f;
+    --ink-soft: rgb(20 24 31 / 55%);
+    /* Ticks and numerals: one solid ink, no graduated greys. */
+    --dial-mark: #000000;
+
+    /*
+     * The remaining ink. `--remaining-base` is the theme's own red — the colour
+     * the toolbar badge shows when the time is up — and the base for the three
+     * values the “Remaining” setting writes at runtime (see `useRemainingColor`).
+     *
+     * `--remaining` is the live colour: the badge's ramp while Gradient is
+     * chosen, so the sector and the readout control follow the time left.
+     * `--preview` is the colour a click would start, so it never follows the grey
+     * a paused timer shows. `--accent` is the controls' hover and focus colour.
+     */
+    --remaining-base: #e0201b;
+    --remaining: var(--remaining-base);
+    --preview: var(--remaining-base);
+    /* Solid ink, like the numerals. */
+    --readout: #000000;
+    /* The readout disc is the same material as the face — a layer of the surface
+       raised by its own shadow, like the corner controls — so it follows the
+       theme and the Face slot instead of sitting on the face as a white blob. */
+    --readout-surface: var(--surface);
+    /* Soft drop shadow under the readout disc: translucent black-blue, like a
+       CSS box-shadow. */
+    --readout-shadow: rgb(15 23 42 / 30%);
+    /* Cast inwards from the disc's rim, so the disc reads as a recess that the
+       ticks and the readout gather around. Deliberately the same shadow as the
+       readout disc's: one light, two directions. */
+    --disc-inner-shadow: var(--readout-shadow);
+
+    /* The controls' interactive signal (hover and focus). Written from the
+       “Remaining” choice at runtime; this is the Gradient default. */
+    --accent: var(--remaining-base);
+    --control-ink: #14181f;
+
+    /* ---- settings screen ---- */
+    --panel: #ffffff;
+    --panel-border: rgb(20 24 31 / 12%);
+}
+
+/*
+ * Dark theme (AGENTS.md "Settings" — Appearance). Set from `data-theme` on <html>,
+ * which `useSettingsTheme` resolves from the mode; Auto follows the OS
+ * `prefers-color-scheme`. Only the palette flips — every size stays put.
+ */
+
+[data-theme='dark'] {
+    color-scheme: dark;
+    --surface: #1d1b17;
+    --ink: #e8eaee;
+    --ink-soft: rgb(232 234 238 / 55%);
+    --dial-mark: #e8eaee;
+    --remaining-base: #ff4a3d;
+    --readout: #f2f4f7;
+    --readout-shadow: rgb(0 0 0 / 55%);
+    --control-ink: #e8eaee;
+    /* Soft plastic in the dark: a faint cast off the top-left, a deeper shade
+       off the bottom-right, so the control still pops off a dark surface. */
+    --control-sheen: rgb(255 255 255 / 16%);
+    --control-cast: rgb(0 0 0 / 60%);
+    --control-press-shade: rgb(0 0 0 / 58%);
+    --panel: #181b21;
+    --panel-border: rgb(232 234 238 / 14%);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-ui);
+    overflow: hidden;
+    transition: background-color 240ms ease;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+button {
+    margin: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/*
+ * Only keyboard focus draws a ring. A mouse click focuses whatever it lands on,
+ * and the browser then paints its own default ring — an unrounded amber
+ * rectangle, not the app's rounded accent one above. The `:focus-visible` rules
+ * deliberately reserve the ring for the keyboard, so cancel the UA ring wherever
+ * focus is not `:focus-visible` (the timer face is a `role="slider"` `<svg>`,
+ * which is focused by every click on the dial).
+ *
+ * `:where()` holds this at zero specificity, so it cancels only the UA's default
+ * ring and loses to any outline a component writes for itself. The settings
+ * swatchs draw their selection ring with `outline`, and a bare
+ * `:focus:not(:focus-visible)` out-specified that rule and erased the ring for as
+ * long as the clicked swatch kept focus.
+ */
+
+:where(:focus:not(:focus-visible)) {
+    outline: none;
+}
+
+#root {
+    height: 100%;
+}
+
+/*
+ * The popup panel is square, like the dial's viewBox: the SVG fits its square
+ * into the slot and centres the leftover, so any extra height becomes dead
+ * space above 0 and below 30. A square panel leaves the dial flush.
+ */
+
+[data-surface='popup'] #root {
+    width: 380px;
+    height: 380px;
+}
+
+[data-surface='fullscreen'] #root {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* The settings screen is a full page and may scroll; the timer surfaces don't. */
+
+html[data-surface='settings'] body {
+    overflow-y: auto;
+}
+
+[data-surface='settings'] #root {
+    width: 100%;
+    min-height: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body {
+        transition: none;
+    }
+}
