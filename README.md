@@ -11,4 +11,4 @@ I Just forked it, and added a total elasped Timer, Hope it Helps 😉
 
 - [Report a bug or ask for a feature](https://github.com/alexewerlof/1-click-timer/issues)
 - [Source code](https://github.com/alexewerlof/1-click-timer)
-- [The author](https://www.instagram.com/maher.mehadi/) 
+- [The Branch-author](https://www.instagram.com/maher.mehadi/) 
